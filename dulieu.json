@@ -1,0 +1,835 @@
+{
+  "exportedAt": "2026-12-29",
+  "people": [
+    {
+      "id": "P0001",
+      "name": "Lê Hữu Đại",
+      "gender": "nam",
+      "birth": 1885,
+      "death": 1949,
+      "gioAm": "14/8",
+      "note": "Quê quán: Quỳnh Lưu, Nghệ An. Lê Tam Kính (thứ 3), Lê văn Ngữ (út) ra Hà Nội."
+    },
+    {
+      "id": "P0002",
+      "name": "Lê Thị Nịnh",
+      "gender": "nu",
+      "birth": 1885,
+      "death": 1950,
+      "gioAm": "20/12",
+      "spouseOfId": "P0001",
+      "spouseOrder": 1
+    },
+    {
+      "id": "P0003",
+      "name": "Lê Tam Kính",
+      "gender": "nam",
+      "birth": 1916,
+      "death": 1998,
+      "gioAm": "17/5",
+      "note": "Thường gọi là Ông Giáo",
+      "bloodParentId": "P0001",
+      "otherParentId": "P0002",
+      "birthOrder": 3
+    },
+    {
+      "id": "P0004",
+      "name": "Nguyễn Thị Lý",
+      "gender": "nu",
+      "birth": 1924,
+      "death": 2022,
+      "gioAm": "14/10",
+      "spouseOfId": "P0003",
+      "spouseOrder": 1
+    },
+    {
+      "id": "P0006",
+      "name": "Lê Văn Ngữ",
+      "gender": "nam",
+      "birth": 1930,
+      "death": 1984,
+      "gioAm": "16/8",
+      "bloodParentId": "P0001",
+      "otherParentId": "P0002",
+      "birthOrder": 8
+    },
+    {
+      "id": "P0007",
+      "name": "Đinh Thị Hữu",
+      "gender": "nu",
+      "birth": 1936,
+      "note": "Năm sinh thực tế là 1934",
+      "spouseOfId": "P0006",
+      "spouseOrder": 1
+    },
+    {
+      "id": "P0008",
+      "name": "Lê Tam Kiêm",
+      "gender": "nam",
+      "birth": 1941,
+      "bloodParentId": "P0003",
+      "otherParentId": "P0004",
+      "birthOrder": 1
+    },
+    {
+      "id": "P0009",
+      "name": "Chị Oanh",
+      "gender": "nu",
+      "birth": 1945,
+      "spouseOfId": "P0008",
+      "spouseOrder": 1
+    },
+    {
+      "id": "P0010",
+      "name": "Lê Thị Ái",
+      "gender": "nu",
+      "birth": 1945,
+      "bloodParentId": "P0003",
+      "otherParentId": "P0004",
+      "birthOrder": 2
+    },
+    {
+      "id": "P0014",
+      "name": "Lê Quốc Anh",
+      "gender": "nam",
+      "birth": 1965,
+      "bloodParentId": "P0006",
+      "otherParentId": "P0007",
+      "birthOrder": 1
+    },
+    {
+      "id": "P0015",
+      "name": "Nguyễn Thị Mai Nguyên",
+      "gender": "nu",
+      "birth": 1973,
+      "spouseOfId": "P0014",
+      "spouseOrder": 1
+    },
+    {
+      "id": "P0016",
+      "name": "Lê Hiền Anh",
+      "gender": "nu",
+      "birth": 1968,
+      "bloodParentId": "P0006",
+      "otherParentId": "P0007",
+      "birthOrder": 2
+    },
+    {
+      "id": "P0017",
+      "name": "Lê Thị Vân Anh",
+      "gender": "nu",
+      "birth": 1969,
+      "note": "Con nuôi từ nhỏ, như con đẻ trong cây.",
+      "bloodParentId": "P0006",
+      "otherParentId": "P0007",
+      "birthOrder": 3,
+      "adopted": true
+    },
+    {
+      "id": "P0019",
+      "name": "Lê Sơn",
+      "gender": "nam",
+      "birth": 1970,
+      "bloodParentId": "P0008",
+      "otherParentId": "P0009",
+      "birthOrder": 1
+    },
+    {
+      "id": "P0020",
+      "name": "Hà Lan",
+      "gender": "nu",
+      "birth": 1975,
+      "spouseOfId": "P0019",
+      "spouseOrder": 1
+    },
+    {
+      "id": "P0021",
+      "name": "Lê .... Vân",
+      "gender": "nu",
+      "birth": 1974,
+      "bloodParentId": "P0008",
+      "otherParentId": "P0009",
+      "birthOrder": 2
+    },
+    {
+      "id": "P0023",
+      "name": "Lê Quang Anh",
+      "gender": "nam",
+      "birth": 1998,
+      "note": "Tên thường gọi: Bin",
+      "bloodParentId": "P0014",
+      "otherParentId": "P0015",
+      "birthOrder": 1
+    },
+    {
+      "id": "P0024",
+      "name": "Đinh Trần Ánh Dương",
+      "gender": "nu",
+      "birth": 2001,
+      "spouseOfId": "P0023",
+      "spouseOrder": 1
+    },
+    {
+      "id": "P0025",
+      "name": "Lê Nam Anh",
+      "gender": "nam",
+      "birth": 2003,
+      "note": "Tên thường gọi: Bop",
+      "bloodParentId": "P0014",
+      "otherParentId": "P0015",
+      "birthOrder": 2
+    },
+    {
+      "id": "P0026",
+      "name": "Lê Hà Tú",
+      "gender": "nam",
+      "birth": 1997,
+      "bloodParentId": "P0019",
+      "otherParentId": "P0020",
+      "birthOrder": 1
+    },
+    {
+      "id": "P0029",
+      "name": "Nguyễn Linh",
+      "gender": "nu",
+      "birth": 1996,
+      "spouseOfId": "P0026",
+      "spouseOrder": 1
+    },
+    {
+      "id": "P0033",
+      "name": "Lê Cộng Hòa",
+      "gender": "nam",
+      "birth": 1951,
+      "death": 2007,
+      "gioAm": "15/6",
+      "bloodParentId": "P0003",
+      "otherParentId": "P0004",
+      "birthOrder": 3
+    },
+    {
+      "id": "P0034",
+      "name": "Chị Hậu",
+      "gender": "nu",
+      "birth": 1953,
+      "spouseOfId": "P0033",
+      "spouseOrder": 1,
+      "spouseRank": "ca",
+      "divorced": true
+    },
+    {
+      "id": "P0035",
+      "name": "Mai Hiền",
+      "gender": "nu",
+      "birth": 1971,
+      "spouseOfId": "P0033",
+      "spouseOrder": 2,
+      "spouseRank": "thu"
+    },
+    {
+      "id": "P0036",
+      "name": "Lê Hòa Bình",
+      "gender": "nam",
+      "birth": 1958,
+      "note": "Sinh đôi với Lê Bình Yên",
+      "bloodParentId": "P0003",
+      "otherParentId": "P0004",
+      "birthOrder": 4
+    },
+    {
+      "id": "P0037",
+      "name": "Nguyễn Thị Hồng",
+      "gender": "nu",
+      "birth": 1962,
+      "spouseOfId": "P0036",
+      "spouseOrder": 1
+    },
+    {
+      "id": "P0038",
+      "name": "Lê Bình Yên",
+      "gender": "nam",
+      "birth": 1958,
+      "note": "Sinh đôi với Lê Hòa Bình",
+      "bloodParentId": "P0003",
+      "otherParentId": "P0004",
+      "birthOrder": 5
+    },
+    {
+      "id": "P0039",
+      "name": "Lê Văn Minh",
+      "gender": "nam",
+      "birth": 1961,
+      "bloodParentId": "P0003",
+      "otherParentId": "P0004",
+      "birthOrder": 6
+    },
+    {
+      "id": "P0040",
+      "name": "Chị Hạnh",
+      "gender": "nu",
+      "birth": 1960,
+      "spouseOfId": "P0039",
+      "spouseOrder": 1
+    },
+    {
+      "id": "P0041",
+      "name": "Lê Minh Tâm",
+      "gender": "nu",
+      "birth": 1963,
+      "bloodParentId": "P0003",
+      "otherParentId": "P0004",
+      "birthOrder": 7
+    },
+    {
+      "id": "P0042",
+      "name": "Hoàng Hải",
+      "gender": "nam",
+      "birth": 1963,
+      "spouseOfId": "P0041",
+      "spouseOrder": 1
+    },
+    {
+      "id": "P0043",
+      "name": "Nguyễn Thị Xuân",
+      "gender": "nu",
+      "birth": 1959,
+      "spouseOfId": "P0038",
+      "spouseOrder": 1
+    },
+    {
+      "id": "P0044",
+      "name": "Nguyễn Hoàng Hải",
+      "gender": "nam",
+      "birth": 1968,
+      "spouseOfId": "P0017",
+      "spouseOrder": 1
+    },
+    {
+      "id": "P0045",
+      "name": "Nguyễn Hoàng Minh",
+      "gender": "nam",
+      "birth": 2007,
+      "note": "Tên thường gọi: Tuti",
+      "bloodParentId": "P0017",
+      "otherParentId": "P0044",
+      "birthOrder": 1
+    },
+    {
+      "id": "P0046",
+      "name": "Nguyễn Thị Châu Oanh",
+      "gender": "nu",
+      "birth": 2009,
+      "note": "Tên thường gọi: Tu Mỳ",
+      "bloodParentId": "P0017",
+      "otherParentId": "P0044",
+      "birthOrder": 2
+    },
+    {
+      "id": "P0047",
+      "name": "Lê .... Giang",
+      "gender": "nu",
+      "bloodParentId": "P0008",
+      "otherParentId": "P0009",
+      "birthOrder": 3
+    },
+    {
+      "id": "P0048",
+      "name": "\"Chồng Vân\"",
+      "gender": "nam",
+      "death": 2020,
+      "spouseOfId": "P0021",
+      "spouseOrder": 1
+    },
+    {
+      "id": "P0051",
+      "name": "Đoàn Thành",
+      "gender": "nam",
+      "birth": 1940,
+      "death": 2020,
+      "spouseOfId": "P0010",
+      "spouseOrder": 1
+    },
+    {
+      "id": "P0052",
+      "name": "Đoàn Dũng",
+      "gender": "nam",
+      "birth": 1968,
+      "bloodParentId": "P0010",
+      "otherParentId": "P0051",
+      "birthOrder": 1
+    },
+    {
+      "id": "P0053",
+      "name": "...... Thủy",
+      "gender": "nu",
+      "spouseOfId": "P0052",
+      "spouseOrder": 1
+    },
+    {
+      "id": "P0054",
+      "name": "Đoàn .... Hà",
+      "gender": "nu",
+      "bloodParentId": "P0052",
+      "otherParentId": "P0053",
+      "birthOrder": 1
+    },
+    {
+      "id": "P0055",
+      "name": "Đoàn .... Hùng",
+      "gender": "nam",
+      "bloodParentId": "P0052",
+      "otherParentId": "P0053",
+      "birthOrder": 2
+    },
+    {
+      "id": "P0056",
+      "name": "Lê Hải",
+      "gender": "nam",
+      "birth": 1981,
+      "bloodParentId": "P0033",
+      "otherParentId": "P0034",
+      "birthOrder": 1
+    },
+    {
+      "id": "P0057",
+      "name": "Lê Huy",
+      "gender": "nam",
+      "birth": 1985,
+      "bloodParentId": "P0033",
+      "otherParentId": "P0034",
+      "birthOrder": 2
+    },
+    {
+      "id": "P0058",
+      "name": "Lê Mỹ Hoa",
+      "gender": "nu",
+      "birth": 1996,
+      "bloodParentId": "P0033",
+      "otherParentId": "P0035",
+      "birthOrder": 1
+    },
+    {
+      "id": "P0059",
+      "name": "Lê ... Hằng",
+      "gender": "nu",
+      "birth": 1998,
+      "bloodParentId": "P0033",
+      "otherParentId": "P0035",
+      "birthOrder": 2
+    },
+    {
+      "id": "P0060",
+      "name": "..... Phượng",
+      "gender": "nu",
+      "spouseOfId": "P0056",
+      "spouseOrder": 1
+    },
+    {
+      "id": "P0061",
+      "name": "Lê ......",
+      "gender": "nam",
+      "note": "Tên thường gọi: Khoai",
+      "bloodParentId": "P0056",
+      "otherParentId": "P0060",
+      "birthOrder": 1
+    },
+    {
+      "id": "P0062",
+      "name": "Lê Thị ......",
+      "gender": "nu",
+      "birth": 2026,
+      "bloodParentId": "P0056",
+      "otherParentId": "P0060",
+      "birthOrder": 2
+    },
+    {
+      "id": "P0063",
+      "name": "Liễu Hiếu",
+      "gender": "nu",
+      "spouseOfId": "P0057",
+      "spouseOrder": 1
+    },
+    {
+      "id": "P0064",
+      "name": "Bé Su",
+      "gender": "nu",
+      "birth": 2026,
+      "bloodParentId": "P0057",
+      "otherParentId": "P0063",
+      "birthOrder": 1
+    },
+    {
+      "id": "P0065",
+      "name": ".... Tuấn",
+      "gender": "nam",
+      "spouseOfId": "P0058",
+      "spouseOrder": 1
+    },
+    {
+      "id": "P0066",
+      "name": "Hạt Dẻ",
+      "gender": "nu",
+      "note": "Tên thường gọi: Hạt Dẻ",
+      "bloodParentId": "P0058",
+      "otherParentId": "P0065",
+      "birthOrder": 1
+    },
+    {
+      "id": "P0067",
+      "name": "Lê Anh Tuấn",
+      "gender": "nam",
+      "birth": 1979,
+      "bloodParentId": "P0038",
+      "otherParentId": "P0043",
+      "birthOrder": 1
+    },
+    {
+      "id": "P0068",
+      "name": "Lê Tú Anh",
+      "gender": "nam",
+      "bloodParentId": "P0038",
+      "otherParentId": "P0043",
+      "birthOrder": 2
+    },
+    {
+      "id": "P0069",
+      "name": "Lê .... Linh",
+      "gender": "nam",
+      "bloodParentId": "P0067",
+      "birthOrder": 1
+    },
+    {
+      "id": "P0070",
+      "name": "Lê Trọng",
+      "gender": "nam",
+      "bloodParentId": "P0067",
+      "birthOrder": 2
+    },
+    {
+      "id": "P0071",
+      "name": "..... Tính",
+      "gender": "nu",
+      "spouseOfId": "P0067",
+      "spouseOrder": 1
+    },
+    {
+      "id": "P0072",
+      "name": "Lê Minh Trang",
+      "gender": "nam",
+      "birth": 1984,
+      "bloodParentId": "P0039",
+      "otherParentId": "P0040",
+      "birthOrder": 1
+    },
+    {
+      "id": "P0073",
+      "name": "Lê Minh Quang",
+      "gender": "nam",
+      "birth": 1985,
+      "bloodParentId": "P0039",
+      "otherParentId": "P0040",
+      "birthOrder": 2
+    },
+    {
+      "id": "P0074",
+      "name": "Nguyễn Hải Hưng",
+      "gender": "nam",
+      "note": "Tên thường gọi: Bi",
+      "bloodParentId": "P0041",
+      "otherParentId": "P0042",
+      "birthOrder": 1
+    },
+    {
+      "id": "P0075",
+      "name": "Nguyễn Hải Dương",
+      "gender": "nam",
+      "bloodParentId": "P0041",
+      "otherParentId": "P0042",
+      "birthOrder": 2
+    },
+    {
+      "id": "P0076",
+      "name": "Vợ Bi",
+      "gender": "nu",
+      "spouseOfId": "P0074",
+      "spouseOrder": 1
+    },
+    {
+      "id": "P0077",
+      "name": "Lê Quỳnh Lam",
+      "gender": "nam",
+      "birth": 2026,
+      "note": "Tên ở nhà: Bé Bơ",
+      "bloodParentId": "P0026",
+      "otherParentId": "P0029",
+      "birthOrder": 3
+    },
+    {
+      "id": "P0078",
+      "name": "6 người con: 3 trai, 3 gái.",
+      "gender": "nam",
+      "note": "Sống ở Quỳnh Lưu, Nghệ An",
+      "bloodParentId": "P0001",
+      "otherParentId": "P0002",
+      "birthOrder": 9
+    }
+  ],
+  "events": [
+    {
+      "id": "Emy8pqsli",
+      "year": 1979,
+      "qualifier": "exact",
+      "calendar": "duong",
+      "place": "Hà Nội",
+      "personId": "P0043",
+      "tagIds": [
+        "P0038"
+      ],
+      "tagNames": [],
+      "keywordIds": [
+        "K004"
+      ],
+      "content": "Kết hôn",
+      "source": ""
+    },
+    {
+      "id": "Emy8px5m6",
+      "year": 2025,
+      "qualifier": "exact",
+      "calendar": "duong",
+      "place": "Hà Nội",
+      "personId": "P0023",
+      "tagIds": [
+        "P0024"
+      ],
+      "tagNames": [],
+      "keywordIds": [
+        "K004"
+      ],
+      "content": "Kết hôn",
+      "source": "Giấy Đăng ký kết hôn"
+    }
+  ],
+  "keywords": [
+    {
+      "id": "K001",
+      "name": "Đời sống",
+      "parentId": null,
+      "synonyms": [],
+      "hidden": false
+    },
+    {
+      "id": "K002",
+      "name": "sinh",
+      "parentId": "K001",
+      "synonyms": [
+        "ra đời",
+        "chào đời"
+      ],
+      "hidden": false
+    },
+    {
+      "id": "K003",
+      "name": "mất",
+      "parentId": "K001",
+      "synonyms": [
+        "qua đời",
+        "tạ thế"
+      ],
+      "hidden": false
+    },
+    {
+      "id": "K004",
+      "name": "cưới",
+      "parentId": "K001",
+      "synonyms": [
+        "kết hôn",
+        "lấy vợ",
+        "lấy chồng",
+        "thành hôn"
+      ],
+      "hidden": false
+    },
+    {
+      "id": "K005",
+      "name": "sinh con",
+      "parentId": "K001",
+      "synonyms": [
+        "có con"
+      ],
+      "hidden": false
+    },
+    {
+      "id": "K006",
+      "name": "Học tập",
+      "parentId": null,
+      "synonyms": [],
+      "hidden": false
+    },
+    {
+      "id": "K007",
+      "name": "học tập",
+      "parentId": "K006",
+      "synonyms": [
+        "đi học",
+        "học"
+      ],
+      "hidden": false
+    },
+    {
+      "id": "K008",
+      "name": "đỗ đạt",
+      "parentId": "K006",
+      "synonyms": [
+        "thi đỗ",
+        "đậu",
+        "tốt nghiệp"
+      ],
+      "hidden": false
+    },
+    {
+      "id": "K009",
+      "name": "Nghề nghiệp",
+      "parentId": null,
+      "synonyms": [],
+      "hidden": false
+    },
+    {
+      "id": "K010",
+      "name": "nghề nghiệp",
+      "parentId": "K009",
+      "synonyms": [
+        "đi làm",
+        "công việc",
+        "lập nghiệp"
+      ],
+      "hidden": false
+    },
+    {
+      "id": "K011",
+      "name": "Nơi ở",
+      "parentId": null,
+      "synonyms": [],
+      "hidden": false
+    },
+    {
+      "id": "K012",
+      "name": "chuyển nơi ở",
+      "parentId": "K011",
+      "synonyms": [
+        "di cư",
+        "chuyển nhà",
+        "xa quê",
+        "về quê"
+      ],
+      "hidden": false
+    },
+    {
+      "id": "K013",
+      "name": "Quân ngũ",
+      "parentId": null,
+      "synonyms": [],
+      "hidden": false
+    },
+    {
+      "id": "K014",
+      "name": "quân ngũ",
+      "parentId": "K013",
+      "synonyms": [
+        "đi bộ đội",
+        "nhập ngũ"
+      ],
+      "hidden": false
+    },
+    {
+      "id": "K015",
+      "name": "hy sinh",
+      "parentId": "K013",
+      "synonyms": [
+        "liệt sĩ"
+      ],
+      "hidden": false
+    },
+    {
+      "id": "K016",
+      "name": "Sức khỏe",
+      "parentId": null,
+      "synonyms": [],
+      "hidden": false
+    },
+    {
+      "id": "K017",
+      "name": "bệnh tật",
+      "parentId": "K016",
+      "synonyms": [
+        "ốm",
+        "bệnh"
+      ],
+      "hidden": false
+    },
+    {
+      "id": "K018",
+      "name": "Dòng họ",
+      "parentId": null,
+      "synonyms": [],
+      "hidden": false
+    },
+    {
+      "id": "K019",
+      "name": "xây dựng",
+      "parentId": "K018",
+      "synonyms": [
+        "xây nhà",
+        "xây nhà thờ họ"
+      ],
+      "hidden": false
+    },
+    {
+      "id": "K020",
+      "name": "giỗ chạp",
+      "parentId": "K018",
+      "synonyms": [
+        "giỗ"
+      ],
+      "hidden": false
+    },
+    {
+      "id": "K021",
+      "name": "vinh danh",
+      "parentId": "K018",
+      "synonyms": [
+        "phong tặng",
+        "khen thưởng"
+      ],
+      "hidden": false
+    },
+    {
+      "id": "K022",
+      "name": "Khác",
+      "parentId": null,
+      "synonyms": [],
+      "hidden": false
+    },
+    {
+      "id": "K023",
+      "name": "khác",
+      "parentId": "K022",
+      "synonyms": [],
+      "hidden": false
+    }
+  ],
+  "labels": {
+    "levels": [
+      "Ông/Bà",
+      "Cha/Mẹ · Bác/Chú/Cô/Dì",
+      "Anh/Chị/Em",
+      "Con/Cháu",
+      "Cháu/Chắt/Chút"
+    ],
+    "branches": {
+      "P0003": "Chi bác cả",
+      "P0006": "Chi cha"
+    },
+    "familyName": "Lê Văn - Phái Hà Nội"
+  }
+}
